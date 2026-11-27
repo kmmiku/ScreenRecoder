@@ -1,0 +1,12 @@
+/build/
+/vendor/*
+!/vendor/WebView2-LICENSE.txt
+!/vendor/WebView2-NOTICE.txt
+/_handoff/
+/ScreenRecoder.exe
+*.pdb
+*.user
+*.mp4
+*.webm
+Thumbs.db
+Desktop.ini
